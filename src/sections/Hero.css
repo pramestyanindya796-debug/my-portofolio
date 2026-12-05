@@ -1,0 +1,144 @@
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 48px;
+  padding-top: 32px;
+}
+
+/* Kolom kiri: teks */
+.hero__text {
+  flex: 1 1 460px;
+  min-width: 0;
+  padding-bottom: 56px;
+}
+
+.hero__hello {
+  margin: 0;
+  font-size: 15px;
+  letter-spacing: 5px;
+  color: var(--color-bronze-text);
+}
+
+.hero__name {
+  margin: 18px 0 0;
+  font-weight: 500;
+  font-size: clamp(56px, 8.2vw, 112px);
+  line-height: 0.92;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero__name span {
+  display: block;
+}
+
+.hero__role {
+  margin: 24px 0 0;
+  font-size: 17px;
+  letter-spacing: 6px;
+  color: var(--color-bronze-text);
+}
+
+.hero__bio {
+  margin: 24px 0 0;
+  max-width: 400px;
+  line-height: 1.75;
+  color: var(--color-text-body);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+/* Kolom kanan: foto */
+.hero__visual {
+  flex: 1 1 380px;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.hero__arch-wrap {
+  position: relative;
+  padding: 14px 14px 0;
+}
+
+.hero__arch-outline {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #cdbfa6;
+  border-bottom: none;
+  border-radius: 200px 200px 0 0;
+}
+
+.hero__arch {
+  display: block;
+  width: 360px;
+  height: 470px;
+  border-radius: 180px 180px 0 0;
+  object-fit: cover;
+  object-position: center top;
+  background: #d9dce1;
+}
+
+/* Lingkaran status PKL */
+.hero__badge {
+  position: absolute;
+  top: 110px;
+  right: -48px;
+  margin: 0;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px solid #cdbfa6;
+  background: rgba(246, 245, 242, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 10.5px;
+  line-height: 1.6;
+  letter-spacing: 1.5px;
+}
+
+/* Tablet ke bawah: kolom bertumpuk, teks ditengahkan */
+@media (max-width: 940px) {
+  .hero {
+    gap: 40px;
+  }
+
+  .hero__text {
+    text-align: center;
+    padding-bottom: 0;
+  }
+
+  .hero__bio {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+}
+
+/* HP: foto dan lingkaran status dikecilkan */
+@media (max-width: 760px) {
+  .hero__arch {
+    width: 260px;
+    height: 340px;
+    border-radius: 130px 130px 0 0;
+  }
+
+  .hero__badge {
+    right: -16px;
+    width: 104px;
+    height: 104px;
+    font-size: 9.5px;
+    letter-spacing: 1px;
+  }
+}

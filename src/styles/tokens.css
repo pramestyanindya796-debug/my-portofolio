@@ -1,0 +1,20 @@
+:root {
+  /* Warna */
+  --color-bg: #f6f5f2;
+  --color-navy: #1f2a37;
+  --color-navy-deep: #1b2430;
+  --color-slate: #2e3a48;
+  --color-card: #e4e2dd;
+  --color-bronze: #9a7b4f;
+  --color-bronze-text: #7a5f38;
+  --color-text-body: #475262;
+  --color-line: #ddd9d1;
+
+  /* Font */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Jost', system-ui, sans-serif;
+
+  /* Layout */
+  --container: 1160px;
+  --gutter: 24px;
+}
