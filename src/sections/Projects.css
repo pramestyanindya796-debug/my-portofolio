@@ -267,6 +267,19 @@ a.project-card:hover {
   background: var(--color-bronze);
 }
 
+/* Foto proyek di pojok kartu, seirama dengan ilustrasi IoT */
+.project-card__photo {
+  position: absolute;
+  right: -20px;
+  bottom: -16px;
+  width: 180px;
+  height: 112px;
+  object-fit: cover;
+  object-position: left center;
+  border-radius: 8px;
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.3);
+}
+
 @media (max-width: 600px) {
   .project-modal__box {
     padding: 32px 24px;

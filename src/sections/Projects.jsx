@@ -48,7 +48,6 @@ function ProjectModal({ project, onClose }) {
           ×
         </button>
 
-        <p className="project-modal__category caps">{project.category}</p>
         <h3 id="project-modal-title" className="project-modal__title serif">
           {project.title}
         </h3>
@@ -56,14 +55,6 @@ function ProjectModal({ project, onClose }) {
         <p className="project-modal__desc">
           {project.description || 'Deskripsi project belum ditambahkan.'}
         </p>
-
-        {project.tech && project.tech.length > 0 && (
-          <ul className="project-modal__tags">
-            {project.tech.map((t) => (
-              <li key={t} className="caps">{t}</li>
-            ))}
-          </ul>
-        )}
 
         <a
           className="project-modal__cta caps"
@@ -100,7 +91,7 @@ function Projects() {
         {featured.map((project, index) => (
           <article
             key={project.slug}
-            className={index === 0 ? 'project-card project-card--dark' : 'project-card'}
+            className={project.dark ? 'project-card project-card--dark' : 'project-card'}
             role="button"
             tabIndex={0}
             aria-label={`Lihat detail ${project.title}`}
@@ -129,6 +120,9 @@ function Projects() {
             </a>
 
             {project.slug === 'iot-dashboard' && <DashboardMock />}
+            {project.image && (
+            <img className="project-card__photo" src={project.image} alt="" />
+            )}
           </article>
         ))}
 
