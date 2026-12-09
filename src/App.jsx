@@ -1,9 +1,10 @@
 import { Routes, Route } from 'react-router-dom'
 import Layout from './layouts/Layout.jsx'
 import Beranda from './pages/Beranda.jsx'
-import Karya from './pages/Karya.jsx'
-import KaryaDetail from './pages/KaryaDetail.jsx'
-import Tentang from './pages/Tentang.jsx'
+import Work from './pages/Work.jsx'
+import WorkDetail from './pages/WorkDetail.jsx'
+import About from './pages/About.jsx'
+import Contact from './pages/Contact.jsx'
 import NotFound from './pages/NotFound.jsx'
 
 function App() {
@@ -11,9 +12,10 @@ function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<Beranda />} />
-        <Route path="/karya" element={<Karya />} />
-        <Route path="/karya/:slug" element={<KaryaDetail />} />
-        <Route path="/tentang" element={<Tentang />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/work/:slug" element={<WorkDetail />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

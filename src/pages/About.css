@@ -1,0 +1,51 @@
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  padding-top: 48px;
+  padding-bottom: 72px;
+}
+
+.about__tools,
+.about__timeline {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about__tools li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.about__tool-name {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.about__timeline li {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.about__year {
+  font-size: 28px;
+}
+
+.about__timeline p {
+  max-width: 36ch;
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 760px) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

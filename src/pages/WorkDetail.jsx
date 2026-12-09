@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { projects } from '../data/projects.js'
 import NotFound from './NotFound.jsx'
-import './KaryaDetail.css'
+import './WorkDetail.css'
 
 // Blok studi kasus. Kalau isinya kosong, blok ini tidak ditampilkan.
 function Blok({ judul, isi }) {
@@ -14,7 +14,7 @@ function Blok({ judul, isi }) {
   )
 }
 
-function KaryaDetail() {
+function WorkDetail() {
   const { slug } = useParams()
   const index = projects.findIndex((p) => p.slug === slug)
 
@@ -26,7 +26,7 @@ function KaryaDetail() {
   return (
     <article className="studi">
       <div className="container">
-        <Link to="/karya" className="studi__kembali caps">
+        <Link to="/work" className="studi__kembali caps">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
             <path d="M21 12H3M9 6l-6 6 6 6" />
           </svg>
@@ -88,7 +88,7 @@ function KaryaDetail() {
 
       {berikutnya.slug !== project.slug && (
         <div className="container">
-          <Link to={`/karya/${berikutnya.slug}`} className="studi__berikutnya">
+          <Link to={`/work/${berikutnya.slug}`} className="studi__berikutnya">
             <span className="caps">Karya berikutnya</span>
             <span className="serif">{berikutnya.title}</span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
@@ -101,4 +101,4 @@ function KaryaDetail() {
   )
 }
 
-export default KaryaDetail
+export default WorkDetail
