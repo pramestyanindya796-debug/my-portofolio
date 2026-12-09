@@ -1,12 +1,5 @@
 @import './styles/tokens.css';
 
-body {
-  margin: 0;
-  background: var(--color-bg);
-  color: var(--color-navy);
-  font-family: var(--font-sans);
-}
-
 *,
 *::before,
 *::after {
@@ -19,9 +12,9 @@ html {
 
 body {
   margin: 0;
-  background: var(--color-bg);
-  color: var(--color-navy);
-  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-display);
   font-size: 16px;
   line-height: 1.6;
 }
@@ -36,7 +29,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-bronze);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
 
@@ -46,43 +39,24 @@ a {
   padding: 0 var(--gutter);
 }
 
-.caps {
-  text-transform: uppercase;
+.mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
   letter-spacing: 2px;
-}
-
-.serif {
-  font-family: var(--font-serif);
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 18px;
-  min-height: 48px;
-  padding: 0 24px;
-  font-size: 13px;
   text-transform: uppercase;
-  letter-spacing: 2px;
-  text-decoration: none;
-  transition: background-color 0.2s, color 0.2s;
+  color: var(--ink-mute);
 }
 
-.btn--solid {
-  background: var(--color-navy);
-  color: var(--color-bg);
+.display {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  text-transform: uppercase;
+  margin: 0;
 }
 
-.btn--solid:hover {
-  background: var(--color-slate);
-}
-
-.btn--outline {
-  border: 1px solid var(--color-navy);
-  color: var(--color-navy);
-}
-
-.btn--outline:hover {
-  background: var(--color-navy);
-  color: var(--color-bg);
+.rule {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
 }

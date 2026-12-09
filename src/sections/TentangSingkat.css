@@ -1,0 +1,34 @@
+.tentang-singkat {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: start;
+  gap: 64px;
+  padding-top: 88px;
+  padding-bottom: 88px;
+}
+
+.tentang-singkat__tools {
+  padding: 32px;
+  background: var(--color-card);
+}
+
+.tentang-singkat__teks p {
+  margin: 22px 0 28px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--color-text-body);
+  max-width: 46ch;
+}
+
+@media (max-width: 760px) {
+  .tentang-singkat {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .tentang-singkat__tools {
+    padding: 28px 20px;
+  }
+}

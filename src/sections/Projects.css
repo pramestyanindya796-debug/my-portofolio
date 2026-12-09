@@ -3,11 +3,7 @@
 }
 
 .projects__head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
+  margin-bottom: 4px;
 }
 
 .projects__eyebrow {
@@ -24,16 +20,10 @@
   text-transform: uppercase;
 }
 
-.projects__all {
-  font-size: 12px;
-  color: var(--color-bronze-text);
-  text-decoration: none;
-}
-
 .projects__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
   margin-top: 28px;
 }
 
@@ -43,7 +33,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 220px;
+  min-height: 260px;
   padding: 28px;
   overflow: hidden;
   background: var(--color-card);
@@ -68,8 +58,8 @@ a.project-card:hover {
 
 .project-card__title {
   margin: 0;
-  max-width: 7em;
-  font-size: 26px;
+  max-width: 10em;
+  font-size: 28px;
   font-weight: 500;
   line-height: 1.1;
   text-transform: uppercase;
@@ -77,7 +67,7 @@ a.project-card:hover {
 
 .project-card__category {
   margin: 14px 0 0;
-  max-width: 9em;
+  max-width: 14em;
   font-size: 11px;
   line-height: 1.6;
   letter-spacing: 1.5px;
@@ -109,8 +99,8 @@ a.project-card:hover {
   position: absolute;
   right: -20px;
   bottom: -16px;
-  width: 180px;
-  height: 112px;
+  width: 215px;
+  height: 134px;
   padding: 12px;
   border-radius: 8px;
   background: var(--color-bg);
@@ -166,125 +156,21 @@ a.project-card:hover {
   z-index: 2;
 }
 
-/* Pop-up */
-.project-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  background: rgba(20, 26, 36, 0.6);
-  backdrop-filter: blur(3px);
-  animation: project-modal-in 0.2s ease;
-}
-
-@keyframes project-modal-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-.project-modal__box {
-  position: relative;
-  width: 100%;
-  max-width: 520px;
-  max-height: 85vh;
-  overflow-y: auto;
-  padding: 40px;
-  background: var(--color-bg);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
-}
-
-.project-modal__close {
-  position: absolute;
-  top: 14px;
-  right: 18px;
-  width: 34px;
-  height: 34px;
-  border: none;
-  background: none;
-  font-size: 26px;
-  line-height: 1;
-  cursor: pointer;
-  color: var(--color-text-body);
-}
-
-.project-modal__close:hover {
-  color: var(--color-bronze);
-}
-
-.project-modal__category {
-  margin: 0 0 8px;
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  color: var(--color-bronze);
-}
-
-.project-modal__title {
-  margin: 0 0 20px;
-  font-size: 32px;
-  line-height: 1.2;
-}
-
-.project-modal__desc {
-  margin: 0 0 24px;
-  font-size: 15px;
-  line-height: 1.8;
-  color: var(--color-text-body);
-}
-
-.project-modal__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 28px;
-  padding: 0;
-  list-style: none;
-}
-
-.project-modal__tags li {
-  padding: 6px 12px;
-  border: 1px solid var(--color-line);
-  font-size: 10px;
-  letter-spacing: 1.5px;
-}
-
-.project-modal__cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 26px;
-  background: var(--color-slate);
-  color: var(--color-bg);
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  text-decoration: none;
-  transition: background 0.2s;
-}
-
-.project-modal__cta:hover {
-  background: var(--color-bronze);
-}
-
-/* Foto proyek di pojok kartu, seirama dengan ilustrasi IoT */
+/* Foto kecil di pojok kartu */
 .project-card__photo {
   position: absolute;
   right: -20px;
   bottom: -16px;
-  width: 180px;
-  height: 112px;
+  width: 215px;
+  height: 134px;
   object-fit: cover;
   object-position: left center;
   border-radius: 8px;
   box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.3);
 }
 
-@media (max-width: 600px) {
-  .project-modal__box {
-    padding: 32px 24px;
-  }
-  .project-modal__title {
-    font-size: 26px;
+@media (max-width: 760px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
   }
 }

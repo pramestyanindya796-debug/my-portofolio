@@ -1,0 +1,32 @@
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.thumbs__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--dark);
+  text-decoration: none;
+}
+
+.thumbs__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbs__fallback {
+  color: #8d8a83;
+}
+
+@media (max-width: 760px) {
+  .thumbs {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,8 +1,6 @@
-import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
 import { projects } from '../data/projects.js'
 import './Projects.css'
-
-const SLOTS = 3
 
 function DashboardMock() {
   return (
@@ -28,118 +26,41 @@ function DashboardMock() {
   )
 }
 
-function ProjectModal({ project, onClose }) {
-  useEffect(() => {
-    const onKey = (e) => {
-      if (e.key === 'Escape') onClose()
-    }
-    document.addEventListener('keydown', onKey)
-    document.body.style.overflow = 'hidden'
-    return () => {
-      document.removeEventListener('keydown', onKey)
-      document.body.style.overflow = ''
-    }
-  }, [onClose])
-
-  return (
-    <div className="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" onClick={onClose}>
-      <div className="project-modal__box" onClick={(e) => e.stopPropagation()}>
-        <button type="button" className="project-modal__close" onClick={onClose} aria-label="Tutup">
-          ×
-        </button>
-
-        <h3 id="project-modal-title" className="project-modal__title serif">
-          {project.title}
-        </h3>
-
-        <p className="project-modal__desc">
-          {project.description || 'Deskripsi project belum ditambahkan.'}
-        </p>
-
-        <a
-          className="project-modal__cta caps"
-          href={project.liveUrl}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Lihat Project <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </div>
-  )
-}
-
 function Projects() {
-  const [activeProject, setActiveProject] = useState(null)
-
-  const featured = projects.filter((p) => p.featured).slice(0, SLOTS)
-  const emptySlots = SLOTS - featured.length
+  const featured = projects.filter((p) => p.featured)
 
   return (
     <section id="karya" className="projects container">
       <div className="projects__head">
-        <div>
-          <p className="projects__eyebrow caps">Pilihan</p>
-          <h2 className="projects__title serif">Karya</h2>
-        </div>
-        <a href="#karya" className="projects__all caps">
-          Lihat semua karya →
-        </a>
+        <p className="projects__eyebrow caps">Pilihan</p>
+        <h2 className="projects__title serif">Karya</h2>
       </div>
 
       <div className="projects__grid">
-        {featured.map((project, index) => (
-          <article
+        {featured.map((project) => (
+          <Link
             key={project.slug}
+            to={`/karya/${project.slug}`}
             className={project.dark ? 'project-card project-card--dark' : 'project-card'}
-            role="button"
-            tabIndex={0}
             aria-label={`Lihat detail ${project.title}`}
-            onClick={() => setActiveProject(project)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault()
-                setActiveProject(project)
-              }
-            }}
           >
             <div className="project-card__text">
               <h3 className="project-card__title serif">{project.title}</h3>
               <p className="project-card__category caps">{project.category}</p>
             </div>
 
-            <a
-              className="project-card__arrow"
-              href={project.liveUrl}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`Buka ${project.title}`}
-              onClick={(e) => e.stopPropagation()}
-            >
-              ↗
-            </a>
+            <span className="project-card__arrow" aria-hidden="true">
+              &#8599;
+            </span>
 
             {project.slug === 'iot-dashboard' && <DashboardMock />}
-            {project.image && (
-            <img className="project-card__photo" src={project.image} alt="" />
-            )}
-          </article>
-        ))}
 
-        {Array.from({ length: emptySlots }, (_, i) => (
-          <div key={i} className="project-card">
-            <div className="project-card__text">
-              <p className="project-card__title serif">Proyek Berikutnya</p>
-              <p className="project-card__category caps">Segera ditambahkan</p>
-            </div>
-            <span className="project-card__arrow">+</span>
-          </div>
+            {project.image && (
+              <img className="project-card__photo" src={project.image} alt="" />
+            )}
+          </Link>
         ))}
       </div>
-
-      {activeProject && (
-        <ProjectModal project={activeProject} onClose={() => setActiveProject(null)} />
-      )}
     </section>
   )
 }

@@ -1,0 +1,37 @@
+.marquee {
+  overflow: hidden;
+  padding: 12px 0;
+  background: #111111;
+  color: #f2f0eb;
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: geser 30s linear infinite;
+}
+
+.marquee__track.is-reverse {
+  animation-direction: reverse;
+}
+
+.marquee__track span {
+  padding-right: 48px;
+  font-family: ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.marquee__track span::after {
+  content: ' •';
+}
+
+@keyframes geser {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track { animation: none; }
+}

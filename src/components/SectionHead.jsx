@@ -1,0 +1,29 @@
+import { Link } from 'react-router-dom'
+import './SectionHead.css'
+
+function SectionHead({ no, label, title, lines = [], to }) {
+  return (
+    <section className="head container">
+      <hr className="rule" />
+      <p className="mono head__label">{no} / {label}</p>
+
+      <div className="head__row">
+        <h2 className="display head__title">{title}</h2>
+
+        <div className="head__text">
+          {lines.map((l) => (
+            <p key={l}>{l}</p>
+          ))}
+        </div>
+
+        {to && (
+          <Link to={to} className="head__arrow" aria-label={`Go to ${label}`}>
+            →
+          </Link>
+        )}
+      </div>
+    </section>
+  )
+}
+
+export default SectionHead

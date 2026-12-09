@@ -1,26 +1,22 @@
-import Navbar from './sections/Navbar.jsx'
-import Hero from './sections/Hero.jsx'
-import Stats from './sections/Stats.jsx'
-import Projects from './sections/Projects.jsx'
-import About from './sections/About.jsx'
-import Process from './sections/Process.jsx'
-import Contact from './sections/Contact.jsx'
-import Footer from './sections/Footer.jsx'
+import { Routes, Route } from 'react-router-dom'
+import Layout from './layouts/Layout.jsx'
+import Beranda from './pages/Beranda.jsx'
+import Karya from './pages/Karya.jsx'
+import KaryaDetail from './pages/KaryaDetail.jsx'
+import Tentang from './pages/Tentang.jsx'
+import NotFound from './pages/NotFound.jsx'
 
 function App() {
   return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <Stats/>
-        <Projects/>
-        <About/>
-        <Process/>
-        <Contact/>
-        <Footer />
-      </main>
-    </>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Beranda />} />
+        <Route path="/karya" element={<Karya />} />
+        <Route path="/karya/:slug" element={<KaryaDetail />} />
+        <Route path="/tentang" element={<Tentang />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
 

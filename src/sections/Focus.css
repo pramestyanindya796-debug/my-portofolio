@@ -1,0 +1,47 @@
+.focus {
+  padding-top: 72px;
+}
+
+.focus__label {
+  margin: 22px 0 0;
+}
+
+.focus__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 56px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.focus__item {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.focus__title {
+  margin: 10px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.focus__text {
+  max-width: 34ch;
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 760px) {
+  .focus {
+    padding-top: 52px;
+  }
+
+  .focus__grid {
+    grid-template-columns: 1fr;
+  }
+}

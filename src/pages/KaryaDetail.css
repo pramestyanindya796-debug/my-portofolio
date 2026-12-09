@@ -1,0 +1,171 @@
+.studi {
+  padding-top: 110px;
+  padding-bottom: 96px;
+}
+
+.studi__kembali {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 36px;
+  font-size: 11px;
+  color: var(--color-bronze-text);
+  text-decoration: none;
+}
+
+.studi__kembali:hover {
+  color: var(--color-navy);
+}
+
+.studi__meta {
+  margin: 0 0 14px;
+  font-size: 11px;
+  color: var(--color-bronze-text);
+}
+
+.studi__judul {
+  margin: 0;
+  max-width: 13em;
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--color-navy);
+}
+
+.studi__ringkas {
+  margin: 20px 0 0;
+  max-width: 40em;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--color-text-body);
+}
+
+.studi__aksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+/* Gambar besar */
+.studi__gambar {
+  margin: 56px 0 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--color-navy-deep);
+}
+
+.studi__gambar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* Isi studi kasus */
+.studi__isi {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 64px;
+  margin-top: 72px;
+  align-items: start;
+}
+
+.studi__blok + .studi__blok {
+  margin-top: 44px;
+}
+
+.studi__label {
+  margin: 0 0 12px;
+  font-size: 11px;
+  color: var(--color-bronze-text);
+}
+
+.studi__teks {
+  margin: 0;
+  max-width: 38em;
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--color-text-body);
+}
+
+/* Kolom samping */
+.studi__samping {
+  position: sticky;
+  top: 110px;
+  padding-left: 28px;
+  border-left: 1px solid var(--color-line);
+}
+
+.studi__samping-label {
+  margin: 0 0 14px;
+  font-size: 11px;
+  color: var(--color-bronze-text);
+}
+
+.studi__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.studi__tech li {
+  padding: 6px 12px;
+  border: 1px solid var(--color-line);
+  font-size: 10px;
+  color: var(--color-text-body);
+}
+
+/* Tautan karya berikutnya */
+.studi__berikutnya {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 88px;
+  padding: 32px 28px;
+  background: var(--color-navy-deep);
+  color: var(--color-bg);
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.studi__berikutnya:hover {
+  transform: translateY(-3px);
+}
+
+.studi__berikutnya .caps {
+  font-size: 10px;
+  color: #d4c29e;
+}
+
+.studi__berikutnya .serif {
+  flex: 1;
+  font-size: 24px;
+}
+
+@media (max-width: 860px) {
+  .studi__isi {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 48px;
+  }
+  .studi__samping {
+    position: static;
+    padding: 24px 0 0;
+    border-left: none;
+    border-top: 1px solid var(--color-line);
+  }
+  .studi__berikutnya {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 56px;
+  }
+  .studi__berikutnya .serif {
+    flex: 1 1 100%;
+    font-size: 20px;
+  }
+}

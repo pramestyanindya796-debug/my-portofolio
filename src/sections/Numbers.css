@@ -1,0 +1,44 @@
+.numbers {
+  padding-top: 56px;
+}
+
+.numbers__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.numbers__grid li {
+  padding: 32px 0 32px 28px;
+  border-left: 1px solid var(--line);
+}
+
+.numbers__grid li:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.numbers__value {
+  margin: 0 0 8px;
+  font-size: clamp(40px, 6vw, 64px);
+}
+
+@media (max-width: 760px) {
+  .numbers__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .numbers__grid li {
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .numbers__grid li:first-child {
+    border-top: 0;
+  }
+}
