@@ -28,13 +28,20 @@
   border-radius: 50%;
   background: var(--bg);
   color: var(--ink);
-  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.1s;
 }
 
 .rail a:hover {
   background: var(--ink);
   border-color: var(--ink);
   color: var(--bg);
+}
+
+.rail a:active {
+  background: var(--accent-tekan);
+  border-color: var(--accent-tekan);
+  color: var(--bg);
+  transform: scale(0.92);
 }
 
 .rail svg {

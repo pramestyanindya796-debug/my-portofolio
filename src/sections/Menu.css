@@ -73,7 +73,13 @@
 }
 
 .bar__toggle.is-close:active {
+  background: var(--accent-tekan);
+  border-color: var(--accent-tekan);
   transform: scale(0.9);
+}
+
+.bar__toggle.is-close:active span {
+  background: var(--bg);
 }
 
 .menu {
@@ -108,9 +114,12 @@
 }
 
 .menu__item:hover .display,
-
 .menu__item.active .display {
   color: var(--accent);
+}
+
+.menu__item:active .display {
+  color: var(--accent-terang);
 }
 
 .menu__top {
@@ -124,5 +133,6 @@
 }
 
 .bar__toggle:active {
+  background: var(--accent-tekan);
   transform: scale(0.9);
 }

@@ -8,7 +8,10 @@
 .marquee__track {
   display: flex;
   width: max-content;
-  animation: geser 30s linear infinite;
+  animation-name: geser;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
 }
 
 .marquee__track.is-reverse {
@@ -16,6 +19,7 @@
 }
 
 .marquee__track span {
+  flex: none;
   padding-right: 48px;
   font-family: ui-monospace, monospace;
   font-size: 13px;

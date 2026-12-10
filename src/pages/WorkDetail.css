@@ -8,6 +8,15 @@
   margin: 22px 0 0;
   color: var(--ink);
   text-decoration: none;
+  transition: color 0.2s;
+}
+
+.detail__kembali:hover {
+  color: var(--accent);
+}
+
+.detail__kembali:active {
+  color: var(--accent-tekan);
 }
 
 .detail__meta {
@@ -39,12 +48,35 @@
   background: var(--ink);
   color: var(--bg);
   text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.1s;
+}
+
+.detail__btn:hover {
+  background: var(--accent);
+}
+
+.detail__btn:active {
+  background: var(--accent-tekan);
+  color: var(--bg);
+  transform: scale(0.97);
 }
 
 .detail__btn--garis {
   border: 1px solid var(--line);
   background: transparent;
   color: var(--ink);
+}
+
+.detail__btn--garis:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+
+.detail__btn--garis:active {
+  background: var(--accent-tekan);
+  border-color: var(--accent-tekan);
+  color: var(--bg);
 }
 
 .detail__gambar {
@@ -113,6 +145,15 @@
 
 .detail__berikutnya-judul {
   font-size: clamp(22px, 3vw, 34px);
+  transition: color 0.2s;
+}
+
+.detail__berikutnya:hover .detail__berikutnya-judul {
+  color: var(--accent);
+}
+
+.detail__berikutnya:active .detail__berikutnya-judul {
+  color: var(--accent-tekan);
 }
 
 @media (max-width: 760px) {

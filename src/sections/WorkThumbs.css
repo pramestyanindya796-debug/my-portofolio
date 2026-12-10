@@ -118,6 +118,13 @@
   transform: translateX(3px);
 }
 
+.thumbs__item:active .thumbs__arrow {
+  background: var(--accent-tekan);
+  border-color: var(--accent-tekan);
+  color: var(--bg);
+  transform: scale(0.94);
+}
+
 @media (max-width: 760px) {
   .thumbs {
     grid-template-columns: 1fr;

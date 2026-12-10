@@ -55,6 +55,11 @@
   color: var(--accent);
 }
 
+.footer__contact a:active,
+.footer__links a:active {
+  color: var(--accent-terang);
+}
+
 .footer__contact span {
   font-size: 15px;
   color: var(--dark-mute);

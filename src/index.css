@@ -105,3 +105,12 @@ a {
     transition: none;
   }
 }
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:active {
+  color: var(--accent);
+}
