@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { projects } from '../data/projects.js'
 import SectionHead from '../components/SectionHead.jsx'
 import './Work.css'
+import Arrow from '../components/Arrow.jsx'
 
 function Work() {
   return (
@@ -38,7 +39,7 @@ function Work() {
                   ))}
                 </ul>
 
-                <span className="work__more mono">View project →</span>
+                <span className="work__more mono">View project <Arrow /></span>
               </div>
             </Link>
           </article>

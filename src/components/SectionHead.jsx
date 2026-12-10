@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import Arrow from './Arrow.jsx'
 import { useReveal } from '../hooks/useReveal.js'
 import './SectionHead.css'
 
@@ -20,7 +21,7 @@ function SectionHead({ no, label, title, lines = [], to }) {
 
           {to && (
             <Link to={to} className="head__arrow" aria-label={`Go to ${label}`}>
-              →
+              <Arrow />
             </Link>
           )}
         </div>

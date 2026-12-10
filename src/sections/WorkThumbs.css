@@ -105,6 +105,12 @@
   transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
 }
 
+.thumbs__arrow .arrow {
+  width: 18px;
+  height: 18px;
+  vertical-align: 0;
+}
+
 .thumbs__item:hover .thumbs__arrow {
   background: var(--accent);
   border-color: var(--accent);

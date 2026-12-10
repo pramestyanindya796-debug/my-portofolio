@@ -1,4 +1,5 @@
 import './Footer.css'
+import Arrow from '../components/Arrow.jsx'
 
 const email = 'anindyapramesty3@gmail.com'
 
@@ -32,7 +33,7 @@ function Footer() {
           <p className="mono">Elsewhere</p>
           {links.map((l) => (
             <a key={l.label} href={l.url} target="_blank" rel="noreferrer">
-              {l.label} →
+              {l.label} 
             </a>
           ))}
         </div>

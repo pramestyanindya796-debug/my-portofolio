@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { projects } from '../data/projects.js'
 import { useReveal } from '../hooks/useReveal.js'
 import './WorkThumbs.css'
+import Arrow from '../components/Arrow.jsx'
 
 function WorkThumbs() {
   const [ref, show] = useReveal()
@@ -28,7 +29,9 @@ function WorkThumbs() {
 
             <div className="thumbs__foot">
               <p className="thumbs__summary">{p.summary}</p>
-              <span className="thumbs__arrow" aria-hidden="true">→</span>
+              <span className="thumbs__arrow">
+                <Arrow />
+              </span>
             </div>
           </div>
         </Link>

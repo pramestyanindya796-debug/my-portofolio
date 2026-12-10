@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { projects } from '../data/projects.js'
 import NotFound from './NotFound.jsx'
 import './WorkDetail.css'
+import Arrow from '../components/Arrow.jsx'
 
 // Blok studi kasus. Kalau isinya kosong, blok ini tidak ditampilkan.
 function Blok({ judul, isi }) {
@@ -27,7 +28,9 @@ function WorkDetail() {
     <article className="detail container">
       <hr className="rule" />
 
-      <Link to="/work" className="mono detail__kembali">← All work</Link>
+      <Link to="/work" className="mono detail__kembali">
+        <Arrow dir="left" /> All work
+      </Link>
 
       <p className="mono detail__meta">
         {project.category}
@@ -39,11 +42,11 @@ function WorkDetail() {
 
       <div className="detail__aksi">
         <a href={project.liveUrl} className="detail__btn mono" target="_blank" rel="noreferrer">
-          Open website →
+          Open website <Arrow />
         </a>
         {project.repoUrl && (
           <a href={project.repoUrl} className="detail__btn detail__btn--garis mono" target="_blank" rel="noreferrer">
-            View code →
+            View code <Arrow />
           </a>
         )}
       </div>
@@ -77,7 +80,7 @@ function WorkDetail() {
         <Link to={`/work/${berikutnya.slug}`} className="detail__berikutnya">
           <span className="mono">Next project</span>
           <span className="display detail__berikutnya-judul">{berikutnya.title}</span>
-          <span aria-hidden="true">→</span>
+          <Arrow />
         </Link>
       )}
     </article>
