@@ -1,9 +1,12 @@
 import { Link } from 'react-router-dom'
+import { useReveal } from '../hooks/useReveal.js'
 import './SectionHead.css'
 
 function SectionHead({ no, label, title, lines = [], to }) {
+  const [ref, show] = useReveal()
+
   return (
-    <section className="head container">
+    <section ref={ref} className={`head container reveal${show ? ' is-in' : ''}`}>
       <hr className="rule" />
       <p className="mono head__label">{no} / {label}</p>
 

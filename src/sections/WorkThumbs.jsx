@@ -1,10 +1,13 @@
 import { Link } from 'react-router-dom'
 import { projects } from '../data/projects.js'
+import { useReveal } from '../hooks/useReveal.js'
 import './WorkThumbs.css'
 
 function WorkThumbs() {
+  const [ref, show] = useReveal()
+
   return (
-    <div className="thumbs container">
+    <div ref={ref} className={`thumbs container reveal${show ? ' is-in' : ''}`}>
       {projects.map((p, i) => (
         <Link key={p.slug} to={`/work/${p.slug}`} className="thumbs__item">
           <div className="thumbs__media">

@@ -1,3 +1,4 @@
+import { useReveal } from '../hooks/useReveal.js'
 import './Focus.css'
 
 const items = [
@@ -8,8 +9,10 @@ const items = [
 ]
 
 function Focus() {
+  const [ref, show] = useReveal()
+
   return (
-    <section className="focus container">
+    <section ref={ref} className={`focus container reveal${show ? ' is-in' : ''}`}>
       <hr className="rule" />
       <p className="mono focus__label">Focus</p>
 
