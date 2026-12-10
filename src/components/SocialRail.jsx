@@ -4,7 +4,7 @@ function SocialRail() {
   return (
     <div className="rail">
       <a
-        href="https://github.com/pramestyanindya796-debug"
+        href="https://github.com/anindyapramesty"
         target="_blank"
         rel="noreferrer"
         aria-label="GitHub"

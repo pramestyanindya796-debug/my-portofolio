@@ -2,7 +2,7 @@ import SectionHead from '../components/SectionHead.jsx'
 import './Contact.css'
 
 const rows = [
-  { label: 'Github', value: 'pramestyanindya796-debug', href: 'https://github.com/pramestyanindya796-debug' },
+  { label: 'Github', value: 'anindyapramesty', href: 'https://github.com/anindyapramesty' },
   { label: 'Instagram', value: '@anindytrys', href: 'https://www.instagram.com/anindytrys/' },
   { label: 'Email', value: 'anindyapramesty3@gmail.com', href: 'mailto:anindyapramesty3@gmail.com' },
 ]

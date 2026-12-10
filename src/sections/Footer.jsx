@@ -3,7 +3,7 @@ import './Footer.css'
 const email = 'anindyapramesty3@gmail.com'
 
 const links = [
-  { label: 'GitHub', url: 'https://github.com/pramestyanindya796-debug' },
+  { label: 'GitHub', url: 'https://github.com/anindyapramesty' },
   { label: 'Instagram', url: 'https://www.instagram.com/anindytrys/' },
 ]
 
