@@ -7,9 +7,9 @@ import './WorkDetail.css'
 function Blok({ judul, isi }) {
   if (!isi) return null
   return (
-    <section className="studi__blok">
-      <p className="studi__label caps">{judul}</p>
-      <p className="studi__teks">{isi}</p>
+    <section className="detail__blok">
+      <p className="mono">{judul}</p>
+      <p className="detail__teks">{isi}</p>
     </section>
   )
 }
@@ -24,78 +24,61 @@ function WorkDetail() {
   const berikutnya = projects[(index + 1) % projects.length]
 
   return (
-    <article className="studi">
-      <div className="container">
-        <Link to="/work" className="studi__kembali caps">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-            <path d="M21 12H3M9 6l-6 6 6 6" />
-          </svg>
-          Semua karya
-        </Link>
+    <article className="detail container">
+      <hr className="rule" />
 
-        <p className="studi__meta caps">
-          {project.category}
-          {project.year && <span> · {project.year}</span>}
-        </p>
-        <h1 className="studi__judul serif">{project.title}</h1>
-        <p className="studi__ringkas">{project.summary}</p>
+      <Link to="/work" className="mono detail__kembali">← All work</Link>
 
-        <div className="studi__aksi">
-          <a href={project.liveUrl} className="btn btn--solid" target="_blank" rel="noreferrer">
-            Buka Website
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-              <path d="M7 17L17 7M9 7h8v8" />
-            </svg>
+      <p className="mono detail__meta">
+        {project.category}
+        {project.year && <span> / {project.year}</span>}
+      </p>
+
+      <h1 className="display detail__judul">{project.title}</h1>
+      <p className="detail__ringkas">{project.summary}</p>
+
+      <div className="detail__aksi">
+        <a href={project.liveUrl} className="detail__btn mono" target="_blank" rel="noreferrer">
+          Open website →
+        </a>
+        {project.repoUrl && (
+          <a href={project.repoUrl} className="detail__btn detail__btn--garis mono" target="_blank" rel="noreferrer">
+            View code →
           </a>
-          {project.repoUrl && (
-            <a href={project.repoUrl} className="btn btn--outline" target="_blank" rel="noreferrer">
-              Lihat Kode
-            </a>
-          )}
-        </div>
+        )}
       </div>
 
       {project.image && (
-        <div className="container">
-          <figure className="studi__gambar">
-            <img src={project.image} alt={`Tampilan ${project.title}`} />
-          </figure>
-        </div>
+        <figure className="detail__gambar">
+          <img src={project.image} alt={project.title} />
+        </figure>
       )}
 
-      <div className="container studi__isi">
-        <div className="studi__utama">
-          <Blok judul="Tentang Project" isi={project.description} />
-          <Blok judul="Latar Belakang" isi={project.problem} />
-          <Blok judul="Peran Saya" isi={project.role} />
-          <Blok judul="Keputusan Teknis" isi={project.decision} />
-          <Blok judul="Hasil" isi={project.result} />
+      <div className="detail__isi">
+        <div className="detail__utama">
+          <Blok judul="Overview" isi={project.description} />
+          <Blok judul="Background" isi={project.problem} />
+          <Blok judul="My role" isi={project.role} />
+          <Blok judul="Technical decisions" isi={project.decision} />
+          <Blok judul="Result" isi={project.result} />
         </div>
 
-        <aside className="studi__samping">
-          {project.tech?.length > 0 && (
-            <>
-              <p className="studi__samping-label caps">Teknologi</p>
-              <ul className="studi__tech">
-                {project.tech.map((t) => (
-                  <li key={t} className="caps">{t}</li>
-                ))}
-              </ul>
-            </>
-          )}
+        <aside className="detail__samping">
+          <p className="mono">Tech</p>
+          <ul className="detail__tech">
+            {project.tech.map((t) => (
+              <li key={t} className="mono">{t}</li>
+            ))}
+          </ul>
         </aside>
       </div>
 
       {berikutnya.slug !== project.slug && (
-        <div className="container">
-          <Link to={`/work/${berikutnya.slug}`} className="studi__berikutnya">
-            <span className="caps">Karya berikutnya</span>
-            <span className="serif">{berikutnya.title}</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-              <path d="M3 12h18M15 6l6 6-6 6" />
-            </svg>
-          </Link>
-        </div>
+        <Link to={`/work/${berikutnya.slug}`} className="detail__berikutnya">
+          <span className="mono">Next project</span>
+          <span className="display detail__berikutnya-judul">{berikutnya.title}</span>
+          <span aria-hidden="true">→</span>
+        </Link>
       )}
     </article>
   )

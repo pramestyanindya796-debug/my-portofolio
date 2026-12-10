@@ -8,23 +8,24 @@ export const projects = [
         year : '2025',
         liveUrl : 'https://pramestyanindya796-debug.github.io/IoT_Dashboard/',
         repoUrl : 'https://github.com/pramestyanindya796-debug/IoT_Dashboard',
+        image : '/IoT_Dashboard.webp',
         featured : true,
         dark : true,
 
-        summary : 'Dashboard pemantau suhu dan kelembapan ruangan yang menerima data sensor secara langsung lewat MQTT.',
+        summary : 'A room temperature and humidity monitoring dashboard that receives sensor data in real time via MQTT.',
 
-        description : 'Sistem monitoring suhu dan kelembapan berbasis IoT. Sensor yang terpasang pada rangkaian membaca kondisi ruangan, lalu ESP32 mengolah data tersebut dan mengirimkannya melalui protokol MQTT. Data yang diterima kemudian ditampilkan di website secara real-time dalam bentuk angka dan grafik, sehingga perubahan kondisi ruangan bisa dipantau langsung dari browser tanpa perlu mengecek perangkat secara fisik.',
+        description : 'An IoT-based temperature and humidity monitoring system. Sensors integrated into the circuit read the rooms conditions, and an ESP32 processes this data, transmitting it via the MQTT protocol. The received data is then displayed on a website in real-time—presented as both numerical values ​​and graphs—allowing for the monitoring of environmental changes directly from a browser, without the need to physically check the device.',
 
-        problem : 'Pemantauan suhu dan kelembapan ruangan secara manual membutuhkan pengecekan langsung pada perangkat sensor. Hal ini membuat pengguna kesulitan mengetahui perubahan kondisi ruangan secara cepat dan berkelanjutan.',
-        role : 'Mengembangkan website dashboard untuk menampilkan data suhu dan kelembapan dari sensor IoT. Bertanggung jawab dalam pembuatan antarmuka dashboard, integrasi komunikasi MQTT, serta visualisasi data secara real-time.',
-        decision : 'Menggunakan HTML, CSS, dan JavaScript untuk membangun antarmuka dashboard yang ringan dan responsif, dengan Chart.js untuk menggambar grafiknya. Protokol MQTT dipilih sebagai media komunikasi antara perangkat IoT dan website karena mendukung pertukaran data secara real-time.',
-        result : 'Berhasil membangun dashboard berbasis web yang dapat menampilkan data suhu dan kelembapan dari sensor IoT secara real-time dalam bentuk angka dan grafik. Pengguna dapat memantau perubahan kondisi ruangan melalui browser tanpa harus memeriksa perangkat secara langsung.',
+        problem : 'Manual monitoring of room temperature and humidity requires checking the sensor devices directly. This makes it difficult for users to stay informed about changes in room conditions in a prompt and continuous manner.',
+        role : 'Developing a dashboard website to display temperature and humidity data from IoT sensors. Responsible for creating the dashboard interface, integrating MQTT communication, and implementing real-time data visualization.',
+        decision : 'HTML, CSS, and JavaScript are used to build a lightweight and responsive dashboard interface, with Chart.js employed to render the graphs. The MQTT protocol was selected as the communication medium between the IoT devices and the website, as it supports real-time data exchange.',
+        result : 'Successfully developed a web-based dashboard that displays real-time temperature and humidity data from IoT sensors in the form of numerical values ​​and graphs. Users can monitor changes in room conditions via a web browser, eliminating the need to check the devices directly.',
 
         tech : ['HTML', 'CSS', 'JavaScript', 'Chart.js', 'MQTT'],
     },
     {
         slug : 'desa-wisata-prambanan',
-        title : 'Website Profil Desa Wisata',
+        title : 'Tourist Village Profile Website',
         category : 'Prambanan, Yogyakarta',
         year : '2025',
         liveUrl : 'https://pramestyanindya796-debug.github.io/desa-wisata/',
@@ -33,14 +34,13 @@ export const projects = [
         featured : true,
         dark : true,
 
-        summary : 'Website profil desa wisata yang memperkenalkan sejarah, budaya, dan keindahan kawasan Candi Prambanan.',
+        summary : 'A tourism village profile website that introduces the history, culture, and beauty of the Prambanan Temple area.',
 
-        description : 'Website profil desa wisata yang memperkenalkan sejarah, budaya, dan keindahan kawasan Candi Prambanan. Dibangun menggunakan React dan Vite, dengan React Router sebagai pengatur perpindahan antarhalaman sehingga berpindah menu terasa instan tanpa memuat ulang browser. Setiap kartu budaya dapat diklik untuk menampilkan pop-up berisi penjelasan lengkap, dan seluruh tampilannya menyesuaikan diri mulai dari layar ponsel hingga desktop. Website ini diterbitkan secara otomatis ke GitHub Pages setiap kali kodenya diperbarui.',
-
-        problem : 'Informasi mengenai sejarah, budaya, dan potensi wisata kawasan Prambanan tersebar di berbagai sumber. Dibutuhkan sebuah platform digital yang dapat menyajikan informasi wisata secara terstruktur, menarik, dan mudah diakses oleh pengunjung.',
-        role : 'Mengembangkan website profil desa wisata menggunakan React. Bertanggung jawab dalam pembuatan antarmuka, penyusunan komponen halaman, implementasi navigasi antarhalaman, serta fitur pop-up informasi budaya dan penyesuaian tampilan responsif.',
-        decision : 'Menggunakan React untuk membangun antarmuka berbasis komponen agar kode lebih terstruktur dan mudah dikembangkan. Vite digunakan sebagai build tool dengan konfigurasi bawaan template React, sedangkan React Router diterapkan untuk mengatur navigasi antarhalaman tanpa memuat ulang browser.',
-        result : 'Berhasil membangun website profil desa wisata yang menyajikan informasi sejarah, budaya, dan potensi wisata Prambanan. Website dilengkapi navigasi antarhalaman, pop-up informasi pada kartu budaya, serta tampilan responsif yang dapat diakses melalui perangkat desktop maupun mobile.',
+        description : 'A tourism village profile website that showcases the history, culture, and beauty of the Prambanan Temple area. Built using React and Vite, it employs React Router to manage page navigation, ensuring that switching between menus feels instantaneous without requiring a browser reload. Each cultural card is interactive—clicking it opens a pop-up with a detailed explanation—and the entire layout is fully responsive, adapting seamlessly from mobile screens to desktops. The website is automatically deployed to GitHub Pages whenever the code is updated.',
+        problem : 'Information regarding the history, culture, and tourism potential of the Prambanan area is scattered across various sources. There is a need for a digital platform that can present tourism information in a structured, engaging, and easily accessible manner for visitors.',
+        role : 'Developed a profile website for a tourism village using React. Responsibilities included building the user interface, structuring page components, implementing inter-page navigation, creating pop-up features for cultural information, and ensuring a responsive design.',
+        decision : 'React is used to build component-based interfaces, resulting in code that is more structured and easier to develop. Vite serves as the build tool, utilizing a default React template configuration, while React Router is implemented to manage navigation between pages without requiring a browser reload.',
+        result : 'Successfully developed a tourism village profile website that presents information on the history, culture, and tourism potential of Prambanan. The website features inter-page navigation, pop-up information on cultural cards, and a responsive design accessible via both desktop and mobile devices.',
         tech : ['React', 'Vite', 'React Router', 'CSS'],
     },
 ]

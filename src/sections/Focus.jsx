@@ -1,10 +1,10 @@
 import './Focus.css'
 
 const items = [
-  { no: '01', title: 'Clean layout', text: 'Clear structure so visitors find what they need.' },
-  { no: '02', title: 'Responsive', text: 'Works on phones, tablets and desktops.' },
-  { no: '03', title: 'Simple code', text: 'Readable, and easy to change later.' },
-  { no: '04', title: 'Easy to use', text: 'Short paths, plain labels, no guessing.' },
+  { no: '01', title: 'Clean layout', text: 'A clean and organized website design with intuitive navigation, making it easy for visitors to find the information they need.' },
+  { no: '02', title: 'Responsive', text: 'A flexible website design that adapts to phones, tablets, and desktops, ensuring a smooth and consistent user experience across all devices..' },
+  { no: '03', title: 'Simple code', text: 'Clean, readable, and well-organized code that makes future updates and website maintenance easier.' },
+  { no: '04', title: 'Easy to use', text: 'Simple navigation, clear labels, and straightforward paths help visitors find what they need without confusion.' },
 ]
 
 function Focus() {

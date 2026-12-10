@@ -2,9 +2,9 @@ import SectionHead from '../components/SectionHead.jsx'
 import './Contact.css'
 
 const rows = [
+  { label: 'Github', value: 'pramestyanindya796-debug', href: 'https://github.com/pramestyanindya796-debug' },
+  { label: 'Instagram', value: '@anindytrys', href: 'https://www.instagram.com/anindytrys/' },
   { label: 'Email', value: 'anindyapramesty3@gmail.com', href: 'mailto:anindyapramesty3@gmail.com' },
-  { label: 'Address', value: 'Klaten, Central Java, Indonesia' },
-  { label: 'Instagram', value: '@username', href: 'https://instagram.com/username' },
 ]
 
 function Contact() {
@@ -14,7 +14,7 @@ function Contact() {
         no="03"
         label="Contact"
         title="Contact"
-        lines={['Feel free to reach out, or just a friendly hello.']}
+        lines={['Have a project idea, collaboration opportunity, or just want to say hello? Feel free to reach out. Id love to hear from you!']}
       />
 
       <section className="contact container">

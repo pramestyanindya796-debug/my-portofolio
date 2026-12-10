@@ -49,3 +49,17 @@
     gap: 36px;
   }
 }
+
+.about__logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.about__mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+}

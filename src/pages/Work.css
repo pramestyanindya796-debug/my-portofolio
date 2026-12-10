@@ -1,6 +1,6 @@
 .work {
   padding-top: 40px;
-  padding-bottom: 72px;
+  padding-bottom: 0px;
 }
 
 .work__item {
@@ -21,7 +21,7 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   background: var(--dark);
 }
 
@@ -32,7 +32,7 @@
 }
 
 .work__fallback {
-  color: #8d8a83;
+  color: var(--dark-mute);
 }
 
 .work__title {

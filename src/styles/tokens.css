@@ -1,11 +1,15 @@
 :root {
-  --bg: #f2f0eb;
-  --ink: #111111;
-  --ink-soft: #4a473f;
-  --ink-mute: #6b6861;
-  --line: #d6d2c8;
-  --dark: #1a1a1a;
+  --bg: #eceee4;
+  --ink: #18201a;
+  --ink-soft: #414a41;
+  --ink-mute: #6d766b;
+  --line: #d2d6c8;
 
+  --dark: #18201a;
+  --dark-line: #2e362e;
+  --dark-mute: #8a9387;
+
+  --accent: #9a6b2f;
   --font-display: 'Archivo', system-ui, sans-serif;
   --font-mono: ui-monospace, Menlo, monospace;
 

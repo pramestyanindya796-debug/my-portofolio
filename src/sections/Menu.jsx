@@ -64,7 +64,6 @@ function Menu() {
 
           <div className="menu__foot container mono">
             <span>anindyapramesty3@gmail.com</span>
-            <span>Instagram</span>
           </div>
         </div>
       )}

@@ -20,8 +20,8 @@ function Beranda() {
         label="About"
         title="About"
         lines={[
-          'Student at SMKN 2 Klaten, majoring in information systems, networking and applications.',
-          'Currently interning at CV Futake Indonesia.',
+          'An Information Systems, Networking, and Applications student at SMKN 2 Klaten, currently completing an internship at CV Futake Indonesia.',
+          'Passionate about web development and information technology, and continuously improving technical skills through hands-on projects and real-world experience.',
         ]}
         to="/about"
       />
@@ -31,8 +31,8 @@ function Beranda() {
         label="Work"
         title="Work"
         lines={[
-          'Two projects built with HTML, CSS, JavaScript and React.',
-          'An IoT dashboard and a village tourism profile site.',
+          'Explore two web development projects built using HTML, CSS, JavaScript, and React.',
+          'Featuring an interactive IoT dashboard and a village tourism website designed with     clean layouts, responsive interfaces, and user-friendly navigation.',
         ]}
         to="/work"
       />
@@ -45,7 +45,7 @@ function Beranda() {
         no="03"
         label="Contact"
         title="Contact"
-        lines={['Feel free to reach out, or just a friendly hello.']}
+        lines={['Get in touch for web development opportunities, project collaborations, or professional inquiries. Feel free to reach out with questions, ideas, or simply to say hello. Id be happy to connect and discuss new opportunities.']}
         to="/contact"
       />
     </>

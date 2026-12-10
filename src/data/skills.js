@@ -1,9 +1,15 @@
+import htmlLogo from '../assets/logos/html5.svg'
+import cssLogo from '../assets/logos/css3.svg'
+import jsLogo from '../assets/logos/javascript.svg'
+import phpLogo from '../assets/logos/php.svg'
+import mysqlLogo from '../assets/logos/mysql.svg'
+
 export const tools = [
-  { name: 'HTML', mark: '</>' },
-  { name: 'CSS', mark: '{ }' },
-  { name: 'JavaScript', mark: 'JS' },
-  { name: 'PHP', mark: 'PHP' },
-  { name: 'MySQL', mark: 'SQL' },
+  { name: 'HTML', mark: '</>', logo: htmlLogo },
+  { name: 'CSS', mark: '{ }', logo: cssLogo },
+  { name: 'JavaScript', mark: 'JS', logo: jsLogo },
+  { name: 'PHP', mark: 'PHP', logo: phpLogo },
+  { name: 'MySQL', mark: 'SQL', logo: mysqlLogo },
   { name: 'Networking', mark: 'NET' },
 ];
 

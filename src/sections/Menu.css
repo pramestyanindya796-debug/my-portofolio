@@ -70,7 +70,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border-top: 1px solid #2e2e2e;
+  border-top: 1px solid var(--dark-line);
 }
 
 .menu__item {
@@ -78,7 +78,7 @@
   align-items: baseline;
   gap: 24px;
   padding: 18px 0;
-  border-bottom: 1px solid #2e2e2e;
+  border-bottom: 1px solid var(--dark-line);
   text-decoration: none;
 }
 
@@ -87,13 +87,14 @@
 }
 
 .menu__item:hover .display,
+/* Menu.css */
 .menu__item.active .display {
-  color: #8d8a83;
+  color: var(--accent);
 }
 
 .menu__foot {
   display: flex;
   justify-content: space-between;
   padding-bottom: 28px;
-  color: #8d8a83;
+  color: var(--dark-mute);
 }

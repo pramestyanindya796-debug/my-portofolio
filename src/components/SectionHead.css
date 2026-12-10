@@ -43,9 +43,10 @@
   transition: background-color 0.2s, border-color 0.2s, color 0.2s;
 }
 
+/* SectionHead.css */
 .head__arrow:hover {
-  background: var(--ink);
-  border-color: var(--ink);
+  background: var(--accent);
+  border-color: var(--accent);
   color: var(--bg);
 }
 

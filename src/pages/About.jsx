@@ -16,8 +16,9 @@ function About() {
         label="About"
         title="About"
         lines={[
-          'Student at SMKN 2 Klaten, majoring in information systems, networking and applications.',
-          'I like building websites that are simple and clear.',
+          'I am an Information Systems, Networking, and Applications student at SMKN 2 Klaten, currently completing an internship at CV Futake Indonesia.',
+          'I have an interest in web development and information technology. Through academic projects and professional internship experience, I continue to develop my technical skills, explore new technologies, and gain practical knowledge.',
+          'I am passionate about learning, building useful digital solutions, and improving my abilities to prepare for a future career in the technology industry.',
         ]}
       />
 
@@ -25,9 +26,13 @@ function About() {
         <div className="about__block">
           <p className="mono">Tools</p>
           <ul className="about__tools">
-            {tools.map((t) => (
+                        {tools.map((t) => (
               <li key={t.name}>
-                <span className="mono">{t.mark}</span>
+                {t.logo ? (
+                  <img className="about__logo" src={t.logo} alt="" />
+                ) : (
+                  <span className="mono about__mark">{t.mark}</span>
+                )}
                 <span className="about__tool-name">{t.name}</span>
               </li>
             ))}
