@@ -35,6 +35,64 @@
   font-size: clamp(56px, 13vw, 150px);
 }
 
+.hero__mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+.hero__mask > span {
+  display: block;
+  transform: translateY(100%);
+  animation: naik 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero__mask:nth-child(2) > span {
+  animation-delay: 0.12s;
+}
+
+@keyframes naik {
+  to {
+    transform: translateY(0);
+  }
+}
+
+.hero__top,
+.hero__from,
+.hero__tags,
+.hero__line,
+.hero__photo {
+  animation: muncul 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.hero__top   { animation-delay: 0.05s; }
+.hero__from  { animation-delay: 0.15s; }
+.hero__tags  { animation-delay: 0.45s; }
+.hero__line  { animation-delay: 0.55s; }
+.hero__photo { animation-delay: 0.65s; }
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__mask > span {
+    transform: none;
+    animation: none;
+  .hero__top,
+  .hero__from,
+  .hero__tags,
+  .hero__line,
+  .hero__photo {
+    animation: none;
+  }
+  }
+}
+
 .hero__tags {
   display: flex;
   flex-wrap: wrap;

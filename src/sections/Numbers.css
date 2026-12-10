@@ -42,12 +42,3 @@
     border-top: 0;
   }
 }
-
-.numbers__link {
-  display: block;
-  text-decoration: none;
-}
-
-.numbers__link:hover .numbers__value {
-  color: var(--accent);
-}

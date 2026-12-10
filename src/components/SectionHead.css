@@ -2,14 +2,26 @@
   padding-top: 72px;
 }
 
+main > .head:first-child {
+  padding-top: 32px;
+}
+
+.head:has(+ .band) {
+  padding-bottom: 72px;
+}
+
+.band > .head:first-child {
+  padding-top: 0;
+}
+
 .head__label {
   margin: 22px 0 0;
 }
 
 .head__row {
   display: grid;
-  grid-template-columns: 1fr 1fr auto;
-  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
   gap: 40px;
   margin-top: 18px;
 }
@@ -34,8 +46,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  align-self: auto;
   width: 56px;
   height: 56px;
+  margin-top: 24px;
   border: 1px solid var(--line);
   border-radius: 50%;
   font-size: 20px;
@@ -43,7 +57,6 @@
   transition: background-color 0.2s, border-color 0.2s, color 0.2s;
 }
 
-/* SectionHead.css */
 .head__arrow:hover {
   background: var(--accent);
   border-color: var(--accent);

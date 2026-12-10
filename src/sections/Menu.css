@@ -1,3 +1,10 @@
+.bar-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--bg);
+}
+
 .bar {
   display: flex;
   align-items: center;
@@ -26,12 +33,14 @@
   border-radius: 12px;
   background: var(--ink);
   cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
 }
 
 .bar__toggle span {
   display: block;
   height: 2px;
   background: var(--bg);
+  transition: background-color 0.2s;
 }
 
 .bar__toggle.is-close {
@@ -55,6 +64,18 @@
   transform: rotate(-45deg);
 }
 
+.bar__toggle.is-close:hover {
+  background: var(--accent);
+}
+
+.bar__toggle.is-close:hover span {
+  background: var(--bg);
+}
+
+.bar__toggle.is-close:active {
+  transform: scale(0.9);
+}
+
 .menu {
   position: fixed;
   inset: 0;
@@ -70,7 +91,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border-top: 1px solid var(--dark-line);
+
 }
 
 .menu__item {
@@ -87,14 +108,21 @@
 }
 
 .menu__item:hover .display,
-/* Menu.css */
+
 .menu__item.active .display {
   color: var(--accent);
 }
 
-.menu__foot {
-  display: flex;
-  justify-content: space-between;
-  padding-bottom: 28px;
-  color: var(--dark-mute);
+.menu__top {
+  position: absolute;
+  top: 26px;
+  right: 26px;
+}
+
+.bar__toggle:hover {
+  background: var(--accent);
+}
+
+.bar__toggle:active {
+  transform: scale(0.9);
 }

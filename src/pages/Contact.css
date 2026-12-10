@@ -7,7 +7,7 @@
   margin: 0;
   padding: 36px 40px;
   list-style: none;
-  background: var(--dark);
+  background: var(--panel);
   color: var(--bg);
 }
 
@@ -17,7 +17,7 @@
   align-items: baseline;
   gap: 20px;
   padding: 20px 0;
-  border-bottom: 1px solid var(--dark-line);
+  border-bottom: 1px solid var(--panel-line);
 }
 
 .contact__list li:last-child {

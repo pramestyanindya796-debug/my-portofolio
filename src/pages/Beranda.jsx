@@ -12,8 +12,10 @@ function Beranda() {
 
       <Marquee items={['HTML', 'CSS', 'JavaScript', 'React', 'MySQL', 'PHP']} />
 
-      <Focus />
-      <Numbers />
+      <div className="band">
+        <Focus />
+        <Numbers />
+      </div>
 
       <SectionHead
         no="01"
@@ -26,18 +28,20 @@ function Beranda() {
         to="/about"
       />
 
-      <SectionHead
-        no="02"
-        label="Work"
-        title="Work"
-        lines={[
-          'Explore two web development projects built using HTML, CSS, JavaScript, and React.',
-          'Featuring an interactive IoT dashboard and a village tourism website designed with     clean layouts, responsive interfaces, and user-friendly navigation.',
-        ]}
-        to="/work"
-      />
+      <div className="band">
+        <SectionHead
+          no="02"
+          label="Work"
+          title="Work"
+          lines={[
+            'Explore two web development projects built using HTML, CSS, JavaScript, and React.',
+            'Featuring an interactive IoT dashboard and a village tourism website designed with clean layouts, responsive interfaces, and user-friendly navigation.',
+          ]}
+          to="/work"
+        />
 
-      <WorkThumbs />
+        <WorkThumbs />
+      </div>
 
       <Marquee reverse items={['Open to learn', 'Say hello', 'Klaten, Central Java']} />
 

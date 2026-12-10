@@ -14,13 +14,13 @@ function SectionHead({ no, label, title, lines = [], to }) {
           {lines.map((l) => (
             <p key={l}>{l}</p>
           ))}
-        </div>
 
-        {to && (
-          <Link to={to} className="head__arrow" aria-label={`Go to ${label}`}>
-            →
-          </Link>
-        )}
+          {to && (
+            <Link to={to} className="head__arrow" aria-label={`Go to ${label}`}>
+              →
+            </Link>
+          )}
+        </div>
       </div>
     </section>
   )

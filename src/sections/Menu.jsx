@@ -25,23 +25,24 @@ function Menu() {
 
   return (
     <>
-      <header className="bar container">
-        <Link to="/" className="bar__logo">ANINDYA.</Link>
-        <button
-          type="button"
-          className="bar__toggle"
-          aria-label="Open menu"
-          aria-expanded={open}
-          onClick={() => setOpen(true)}
-        >
-          <span></span><span></span><span></span>
-        </button>
+           <header className="bar-wrap">
+        <div className="bar container">
+          <Link to="/" className="bar__logo">ANINDYA.</Link>
+          <button
+            type="button"
+            className="bar__toggle"
+            aria-label="Open menu"
+            aria-expanded={open}
+            onClick={() => setOpen(true)}
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </header>
-
-      {open && (
+      
+            {open && (
         <div className="menu">
-          <div className="bar container">
-            <span className="bar__logo">ANINDYA.</span>
+          <div className="menu__top">
             <button type="button" className="bar__toggle is-close" aria-label="Close menu" onClick={() => setOpen(false)}>
               <span></span><span></span>
             </button>
@@ -62,9 +63,6 @@ function Menu() {
             ))}
           </nav>
 
-          <div className="menu__foot container mono">
-            <span>anindyapramesty3@gmail.com</span>
-          </div>
         </div>
       )}
     </>

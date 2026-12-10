@@ -1,8 +1,29 @@
+import { useState, useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
 import './SocialRail.css'
 
 function SocialRail() {
+  const [show, setShow] = useState(false)
+  const { pathname } = useLocation()
+
+    useEffect(() => {
+    const onScroll = () => {
+      const bisaDigulung = document.documentElement.scrollHeight - window.innerHeight
+      setShow(window.scrollY > 200 || bisaDigulung < 240)
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+    }
+  }, [])
+
+  if (pathname === '/contact') return null
+
   return (
-    <div className="rail">
+    <div className={show ? 'rail is-show' : 'rail'}>
       <a
         href="https://github.com/anindyapramesty"
         target="_blank"

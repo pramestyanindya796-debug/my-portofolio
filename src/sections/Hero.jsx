@@ -16,8 +16,9 @@ function Hero() {
 
       <p className="mono hero__from">From Klaten, Central Java</p>
 
-      <h1 className="display hero__title">
-        Web<br />Developer
+        <h1 className="display hero__title">
+        <span className="hero__mask"><span>Web</span></span>
+        <span className="hero__mask"><span>Developer</span></span>
       </h1>
 
       <ul className="hero__tags">

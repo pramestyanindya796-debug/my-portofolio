@@ -1,14 +1,19 @@
 .footer {
   margin-top: 80px;
+  background: var(--ink);
+  color: var(--bg);
 }
 
 .footer__top {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
   gap: 40px;
-  padding-top: 48px;
-  padding-bottom: 48px;
-  border-top: 1px solid var(--line);
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+.footer .mono {
+  color: var(--dark-mute);
 }
 
 .footer__logo {
@@ -23,7 +28,7 @@
   margin: 14px 0 0;
   font-size: 15px;
   line-height: 1.7;
-  color: var(--ink-soft);
+  color: var(--dark-mute);
 }
 
 .footer__contact,
@@ -47,23 +52,22 @@
 
 .footer__contact a:hover,
 .footer__links a:hover {
-  text-decoration: underline;
+  color: var(--accent);
 }
 
 .footer__contact span {
   font-size: 15px;
-  color: var(--ink-soft);
+  color: var(--dark-mute);
 }
 
 .footer__bar {
-  background: var(--ink);
+  border-top: 1px solid var(--dark-line);
 }
 
 .footer__bar p {
   margin: 0 auto;
   padding-top: 16px;
   padding-bottom: 16px;
-  color: var(--dark-mute);
 }
 
 @media (max-width: 760px) {

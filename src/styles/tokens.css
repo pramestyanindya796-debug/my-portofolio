@@ -1,5 +1,6 @@
 :root {
   --bg: #eceee4;
+  --bg-alt: #dde1d2;
   --ink: #18201a;
   --ink-soft: #414a41;
   --ink-mute: #6d766b;
@@ -8,6 +9,8 @@
   --dark: #18201a;
   --dark-line: #2e362e;
   --dark-mute: #8a9387;
+  --panel: #2c3a2d;
+  --panel-line: #46543f;
 
   --accent: #9a6b2f;
   --font-display: 'Archivo', system-ui, sans-serif;
